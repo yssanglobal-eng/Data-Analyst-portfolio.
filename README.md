@@ -3,7 +3,7 @@
 Data Analyst portfolio focused on transforming raw data into actionable business insights. 
 
 ## Tech Stack 
-- SQL / PostgreQL
+- SQL / PostgreSQL
 - Python
 - Pandas
 - Excel
