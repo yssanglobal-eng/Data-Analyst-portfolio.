@@ -1,10 +1,6 @@
-import pandas as pd 
+import pandas as pd
 
-#cargar dataset de productos 
-df = pd.read_csv("products.csv")
+df = pd.read_csv("instacart-data-analysis/data/raw/products.csv")
 
-# mostrar las primeras 5 filas 
 print(df.head())
-
-# mostrar las últimas 5 filas
-print(df.tail()) 
+print(df.tail())

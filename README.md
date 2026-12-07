@@ -12,8 +12,8 @@ Data Analyst portfolio focused on transforming raw data into actionable business
 
 ## Projects 
 
-### Instacart Customer Behavior Analysis 
-Analysis of customer purchasing behavior, reorder patterns, product performance and shopping trends. 
 
-Tools: SQL, PostgreSQL, Python, Pandas, Power BI 
-
+### [Instacart Customer Behavior Analysis](./instacart-data-analysis)
+End-to-end analysis of customer purchasing behavior, reorder patterns, product performance, and shopping trends.
+- **Tools:** SQL, PostgreSQL, Python, Pandas, Power BI
+- **Status:** In progress — Data cleaning & catalog validation completed (`01_products_cleaning.ipynb`)
