@@ -11,3 +11,5 @@ __pycache__/
 
 # Configuraciones locales
 .env
+instacart-data-analysis/data/processed/orders_clean.csv
+instacart-data-analysis/notebooks/03_orders_cleaning.ipynb
