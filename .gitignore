@@ -1,5 +1,6 @@
-# Datasets originales de Instacart
+# Datasets originales y pesados de Instacart
 instacart-data-analysis/data/raw/
+instacart-data-analysis/data/processed/orders_clean.csv
 
 # Entornos virtuales de Python
 .venv/
@@ -11,5 +12,3 @@ __pycache__/
 
 # Configuraciones locales
 .env
-instacart-data-analysis/data/processed/orders_clean.csv
-instacart-data-analysis/notebooks/03_orders_cleaning.ipynb
